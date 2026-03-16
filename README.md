@@ -1,0 +1,1 @@
+# tugas-2-Teknik-Pengambilan-Sampel-dan-Data-Wrangling
